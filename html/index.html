@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>QR Code Generator for Square Payments</title>
+        <style>
+            body{
+                background-color: rgba(96, 140, 168, 0.513);
+            }
+            form{
+                display:grid;
+            }
+            fieldset{
+                display:grid;
+                justify-self: center;
+                justify-content: center;
+            }
+            input#submit{
+                margin-top:1vh;
+            }
+
+
+        </style>
+    </head>
+    <body>
+        <form action="create_payment_link" method="get">
+            <fieldset>
+                <label for="item">Item Description: </label>
+                <input id="item_description" name="item_description" type="text"/><br>
+                <label for="price">Price: </label>
+                <input id="price" name="price" type="number"/>
+                <input id="submit" type="submit"/>
+            </fieldset>
+        </form>
+    </body>
+</html>
